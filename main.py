@@ -18,10 +18,12 @@ from QR_Read_Class import QR_Read
 from ssd1306 import SSD1306_I2C as display1306
 from easy_comms import Easy_comms
 from QR_Lookup_table import qr_lookup_table as vpins
+
 data_buf = []
 addr = 0x00
 TINY_CODE_READER_DELAY = 0.4
-
+com1 = Easy_comms(uart_id=1, baud_rate=115200)
+com1.start()
 # i2c is used for the QR Reader and may be used by a 1306 oled display if attached
 i2c = SoftI2C( sda=6, scl=7 )
 #Initialize display if connected

@@ -128,11 +128,11 @@ class SSD1306(framebuf.FrameBuffer):
         self.write_cmd(0)
         self.write_cmd(self.pages - 1)
         self.write_data(self.buffer)
-        
+ ''' 
     def fill(self,c):
         super().fill(c)
         self.show
-        
+  '''      
     def text(self,string,x,y,c):
         super().text(string,x,y,c)
         self.show()

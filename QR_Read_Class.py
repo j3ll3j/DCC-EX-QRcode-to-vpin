@@ -5,7 +5,7 @@ tiny QR reader by usefulsensors
 import struct
 from time import sleep
 import machine
-
+_RPL = False
 class QR_Read:
     # The code reader has the i2c ID of hex 0c, or decimal 12 this is immutable
     TINY_CODE_READER_I2C_ADDRESS = 0x0C
