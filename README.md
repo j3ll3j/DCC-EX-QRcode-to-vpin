@@ -13,9 +13,9 @@ The QR reader reads a code (or nothing) every 200ms. The reader itself is not pr
 Next the vpin is send via serial connection to the command station as **<z** vpin**>** and **<z** -vpin**>** commands
 
 ## Progress
-Details are still being worked out. I have for instance not yet found an ideal distance to ensure it reads all QR codes. The manufacturer states a distance of 10-15 cm but I have been able to get as close as 3cm in initial testing.  I'm building a test rig to find the ideal distance.
+Details are still being worked out. The manufacturer states an ideal distance of 10-15 cm to read codes but I have been able to get as close as 5cm through a tiny 12 x 12 mm window in the rails in initial testing on a carboard test rig.  
 
-I'm now at the stage to get EXRAIL to see and respond to the serial commands. I probably need to write a HAL driver for this. I'll need plenty of help for that.
+I have a version that uses serial to communicate with the CS which does not need a HAL driver. This is more complicated as a solution for the CSB1, I'm told. I'll be working on a I2C version which will require a HAL driver
 
 ## License
 
